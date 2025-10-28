@@ -1,7 +1,8 @@
 streamlit
-pandas
-numpy
 sentence-transformers
 torch
+numpy
+pandas
 matplotlib
-openai
+plotly
+
